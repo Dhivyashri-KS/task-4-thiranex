@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2193b0, #6dd5ed);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #2193b0;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #176b82;
+}
+
+.weather-info {
+    margin-top: 20px;
+}
+
+#city-name {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#temperature {
+    font-size: 55px;
+    color: #2193b0;
+    margin-bottom: 10px;
+}
+
+#weather-condition {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.weather-details {
+    display: flex;
+    gap: 15px;
+}
+
+.detail-box {
+    flex: 1;
+    background: #eaf7fb;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.detail-box h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.detail-box p {
+    font-size: 20px;
+    color: #2193b0;
+    font-weight: bold;
+}
+
+#error-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 20px;
+    }
+
+    .search-section {
+        flex-wrap: wrap;
+    }
+}
